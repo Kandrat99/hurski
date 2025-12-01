@@ -5,7 +5,7 @@
 //  Created by Ivan on 1.12.25.
 //
 
-import UIKit
+
 
 @main
 
